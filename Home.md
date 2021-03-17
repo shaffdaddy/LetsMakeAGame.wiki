@@ -1,1 +1,27 @@
-Welcome to the LetsMakeAGame wiki!
+# Welcome to the LetsMakeAGame wiki!
+
+Here is where we will keep you up to date with what we are doing and how we are proceeding with the project. This is intended to help anyone who is interested in contributing or learning from this project to be instantly updated with the project itself. Each time we have a session, we will update this page and give you new information as what was discussed and what was decided during our meetings. The meetings occur once a month and our regularly scheduled on Thursdays. Please check out the discord channel and/or slack channel for more information on the meeting times.
+
+# Session 1: Ideation
+
+We started the ideation process with a simple process of word association and then had several points where we voted on what was most liked by the audience. The following is how we organized this process and what resulted.
+
+1. Write down three words that you think would be fun to put in a video game  
+   - One word associations, not three word phrases
+2. Allowed the audience to pick two words they would like to associate with each other
+   - Once two words were associated with each other, then those words could no longer be used
+3. Had the audience vote on which two word associations were the most fun to put in a video game
+4. Ordered the two word associations based on most votes
+5. The two words with the highest amount of votes was considered the most wanted to feature
+   - All other two word associations were considered less desirable features, but features that could be put into the game
+
+The end result: Mind Thief was the number one feature we would want to put in to our game
+
+# Session 2: The Pitch
+
+This session was all about, anyone who had an idea about how to implement Mind Thief, pitching it to the group and coming to decision on what game we would like to make the most. The idea here is to get people comfortable pitching their idea to potential investors (in this case the audience). It is great way to flush out your ideas more concretely and convince people to invest their time in putting together the game. Many good ideas were presented and we did not come to a conclusion as to what idea we wanted to go with. There will be a poll being posted in the discord and slack channel in order to allow us to start the next session with a voted on idea.
+
+# Session 3: MVP
+
+This session, we will begin the process of breaking down the most popular idea into sizable and achievable chunks.
+
