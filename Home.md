@@ -23,5 +23,7 @@ This session was all about, anyone who had an idea about how to implement Mind T
 
 # Session 3: MVP
 
-This session, we will begin the process of breaking down the most popular idea into sizable and achievable chunks.
+We started out with a brief talk about what type of features we wanted to potentially do with our game. We had a pre-existing list we had from the last session and then we voted on which features we would like to do the most. Once the first voting period was over we had a tie between three features that we would want to implement. We then voted again this time limiting the vote to just one of the top three features and we had another tie yet again ;). So we then discussed which feature was more important and/or which feature might be easier to do. This was a practice is attempting to find the feature with the highest business value and the easiest to implement. After the final round of voting we then decided on stealing memories through puzzles as our first feature we want to implement. We then had a discussion on how we might do that and during the next session will break down this single feature and split it into tangle sub sections so we can deliver incrementally.
+
+# Session 4: Feature breakdown
 
