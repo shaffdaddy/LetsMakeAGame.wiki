@@ -29,3 +29,5 @@ Here is the feature list: [Feature List](https://docs.google.com/document/d/15H0
 
 # Session 4: Feature breakdown
 
+During our fourth session we went over the list generated from the previous session and chose to work on a complete user experience for the most wanted feature. That break down was then used to generate a user story and list of tasks that are needed to complete that user story. Those stories are available on the project tab and we will begin to discuss our work flow on each individual task so we can coordinate our work flow so that we can track progress and potentially dive in and start doing some work!
+
