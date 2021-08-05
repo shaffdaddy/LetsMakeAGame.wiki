@@ -31,3 +31,18 @@ Here is the feature list: [Feature List](https://docs.google.com/document/d/15H0
 
 During our fourth session we went over the list generated from the previous session and chose to work on a complete user experience for the most wanted feature. That break down was then used to generate a user story and list of tasks that are needed to complete that user story. Those stories are available on the project tab and we will begin to discuss our work flow on each individual task so we can coordinate our work flow so that we can track progress and potentially dive in and start doing some work!
 
+# Session 5: Starting some work!
+
+Meeting goals:
+1) Discuss project board and work flow
+   - How board is set up now
+   - Limitations of this set up
+   - Coordinate work flow
+2) Discuss knowns/unknowns within Unity
+   - What do most people know about using Unity
+   - What do you people want to know
+3) Dive into first task
+   - Start learning by doing!
+   - Best practices within Unity
+   - Testing within Unity
+     - Automated and manual
