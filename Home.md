@@ -33,16 +33,11 @@ During our fourth session we went over the list generated from the previous sess
 
 # Session 5: Starting some work!
 
+We started out by discussing the project board and how we wanted to handle the flow of work. We talked about the ideal situations to handle work flow and the limitations within projects at this point in time. The main concern that was pointed out was that since the board doesn't support epics and/or features we need to handle the individual stories/tasks for each card as their own user stories. Whenever a card is moved to the finished column we will then mark the check box for that specific story/task. Once all the story/tasks have all been marked, the card would be considered done. We opened up Unity and started working on the first task in the feature, that story deals with user movement. We did the easiest movement possible and then began writing tests to confirm our behavior. 
+
+# Session 6: Unity learning and work!
+
 Meeting goals:
-1) Discuss project board and work flow
-   - How board is set up now
-   - Limitations of this set up
-   - Coordinate work flow
-2) Discuss knowns/unknowns within Unity
-   - What do most people know about using Unity
-   - What do you people want to know
-3) Dive into first task
-   - Start learning by doing!
-   - Best practices within Unity
-   - Testing within Unity
-     - Automated and manual
+1) Discuss how to test our code's behavior
+2) Answer/Discuss any questions that our group has about Unity
+3) Implement tasks associated with our first feature
