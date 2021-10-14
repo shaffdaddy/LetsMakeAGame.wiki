@@ -38,7 +38,12 @@ We started out by discussing the project board and how we wanted to handle the f
 # Session 6: Unity learning and work!
 
 We started out discussing the strategies for testing unity game objects. There are several ways to do this but the easiest way to digest it is to think of edit mode tests as your 'unit' tests and play mode test as your integration/system tests. Edit mode has limited use when it comes to Unity and therefore I don't believe spending a ton of time on those tests is value-able. There will be scenarios when you potentially want to test custom editor plugins where that becomes value-able but we discuss that at a later date. For now, we will be focusing our efforts on understanding play mode tests as that test suite will actually run the unity game loop and be more closely related to what an end user would experience. We unfortunately didn't get very far when it comes to the number of tests we wrote. This was in large part due to me forgetting about the limitations of the events you are able to manipulate while running the test runner. Any input/touch events cannot be directly tested within unit, therefore you have to create an abstraction for those particular events. I have a PR (pull request) up for the work that has been done so far but I will review it with everyone at our next meeting
+
+# Session 7: Testing and feature work
+
 Meeting goals:
-1) Discuss how to test our code's behavior
-2) Answer/Discuss any questions that our group has about Unity
-3) Implement tasks associated with our first feature
+1) Understand how we can 'mock' out unity system calls
+2) Understand the limitations of out of the box play mode testing
+3) Start to define testing for prefabs vs production scenes
+   - You can think of this as our roughly shaped testing Pyramid
+4) Finish our first feature
