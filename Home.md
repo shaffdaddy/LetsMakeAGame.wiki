@@ -41,9 +41,12 @@ We started out discussing the strategies for testing unity game objects. There a
 
 # Session 7: Testing and feature work
 
+In this meeting when went into the weeds on this one a bit. We reviewed how to test Unity components that are notoriously difficult to test. We went into a mini session on how to create mocks and use the appropriately within the tests. We then were able to show that are existing behavior is indeed doing what we would expect it to do. We wrote a few tests and discussed how to pick up speed on the project as this first half of the year has been very slow. I am planning on having a couple of the core features finished by our next meeting and then we can do more of a QnA session and discuss what we would like to do moving forward with this project.
+
+# Session 8: New features and Unity questions
+
 Meeting goals:
-1) Understand how we can 'mock' out unity system calls
-2) Understand the limitations of out of the box play mode testing
-3) Start to define testing for prefabs vs production scenes
-   - You can think of this as our roughly shaped testing Pyramid
-4) Finish our first feature
+1) Discuss the implemented features
+2) Answer any questions about testing within Unity
+3) Discuss new potential features
+4) Write out stories for those new features
