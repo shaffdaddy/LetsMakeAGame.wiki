@@ -45,8 +45,12 @@ In this meeting when went into the weeds on this one a bit. We reviewed how to t
 
 # Session 8: New features and Unity questions
 
-Meeting goals:
-1) Discuss the implemented features
-2) Answer any questions about testing within Unity
-3) Discuss new potential features
-4) Write out stories for those new features
+In this meeting we were able to show how to test the remaining player movement requirements. We then started on the memory stealing cases. We showed each other how to use the physics system to detect collisions by using the rigidbody component. After that discussion we implemented some of the memory stealing system. We were able to add a counter to the player, to determine the number of memories collected and display them to the user through the console. After that, we implemented the audio sounds to play when the player steals a memory. We went over how to pull assets from the asset store and started in on the particle system. We experienced some issues when using assets from the asset store for the particle effect due to the universal render pipeline and having older effects on the asset store. This will segue into our next conversation which we will spend some time looking at the particle system and the UI system Unity has. These should be the final two things that we need to get our first epic feature done!
+
+# Session 9: Particles and UI
+
+Goals:
+1. Learn about the two particle systems
+2. Learn about the UI system 
+3. Finish first feature
+4. Answer any questions about the covered material
