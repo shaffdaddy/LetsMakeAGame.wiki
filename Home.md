@@ -49,8 +49,13 @@ In this meeting we were able to show how to test the remaining player movement r
 
 # Session 9: Particles and UI
 
+We started out this meeting discussing particle systems in general. We went over very high level information when it comes to the Unity Particle System. We built a very simple particle system and placed it in our scene so that we could see it in action. There is a lot of material surrounding particles, so I did not go into any painful details around this subject. As we progress further along, I assume we will come back to particles as our game gets more advanced. The second subject we covered was the UI, the UI in Unity is unique in many ways. It behaves in many ways as other GUI systems but there are some major differences. We discussed these differences (mainly no SVG compatability) and how you can mitigate them. The biggest rule that was established is always design for highest resolution and work your way from there. The easiest way to do this, is to take advantage of the anchoring system Unity UI does have. The other good practice is to almost always select scale with screen size for your canvas, this allows your anchoring system to work the same regardless of screen size. We then implemented the score (memory stealing) UI which is just a simple text that gets updated.
+
+# Session 10: Second Feature and more discovery
+
 Goals:
-1. Learn about the two particle systems
-2. Learn about the UI system 
-3. Finish first feature
-4. Answer any questions about the covered material
+1. Start working on our next feature
+2. Expand upon our current work
+3. Discuss any questions related to Unity
+4. Discuss any testing questions
+5. Discuss changes to master that were made
