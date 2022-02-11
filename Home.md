@@ -53,9 +53,5 @@ We started out this meeting discussing particle systems in general. We went over
 
 # Session 10: Second Feature and more discovery
 
-Goals:
-1. Start working on our next feature
-2. Expand upon our current work
-3. Discuss any questions related to Unity
-4. Discuss any testing questions
-5. Discuss changes to master that were made
+We starting working on the second feature which is creating the puzzle game. We discussed different ways to implement the puzzle game and how we want to monitor the workflow. We talked briefly about some updated particle effects and we went through the testing system that was used to verify our work. We then started implementing the puzzle game and got to the point where we wanted to monitor user touches. We stopped at this point as time was running short and we will implement those interactions in the following session.
+
